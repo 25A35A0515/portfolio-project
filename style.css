@@ -1,0 +1,45 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+  }
+  
+  body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+    line-height:1.6;
+  }
+  
+  header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:40px;
+  }
+  
+  section{
+    width:80%;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+  }
+  
+  h2{
+    margin-bottom:15px;
+  }
+  
+  .card,
+  .project-card{
+    background:#f8f8f8;
+    border:1px solid #ddd;
+    padding:15px;
+    margin:10px 0;
+    border-radius:8px;
+  }
+  
+  .card:hover,
+  .project-card:hover{
+    transform:scale(1.02);
+    transition:0.3s;
+  }

@@ -1,0 +1,14 @@
+[
+    {
+      "name": "Traffic Light Simulator",
+      "description": "Simulates working of traffic lights using JavaScript"
+    },
+    {
+      "name": "To-Do List Application",
+      "description": "Helps users manage daily tasks"
+    },
+    {
+      "name": "Color Picker",
+      "description": "Allows users to pick and preview colors"
+    }
+  ]
